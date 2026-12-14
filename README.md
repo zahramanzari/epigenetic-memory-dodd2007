@@ -27,11 +27,34 @@ Time is measured in attempted conversions per nucleosome.
 
 | File | What it does |
 |---|---|
+| `notebooks/group_simulations.ipynb` | **The group's notebook**: simulations and exact calculations for Figures 2–6 of the paper (with all plots saved) |
 | `code/dodd_model.py` | Exact Markov chain on the states (M, A): transition matrix, replication, stationary distribution, switching rate per generation, mean lifetime |
 | `code/run_all.py` | Reproduces every number on the slides (below) |
 | `code/neighbours_only.c` | Stochastic simulation where nucleosomes recruit only their two neighbours |
 | `code/make_figure.py` | Makes `figures/summary.png` |
 | `slides/` | Our Part 3 slides (PDF and PowerPoint) |
+
+## The group notebook
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zahramanzari/epigenetic-memory-dodd2007/blob/main/notebooks/group_simulations.ipynb)
+
+`notebooks/group_simulations.ipynb` reproduces the paper's figures:
+
+| Paper figure | What the notebook does |
+|---|---|
+| Fig. 2 | Stochastic runs for F = 0.4 to 2 and the exact distribution of δ; mean-field states ±D* |
+| Fig. 2E | Landscape −ln P(δ) and mean lifetime against F (exact Markov chain, 1891 states) |
+| Fig. 3 | Gap score G for recruited modification only, demodification only, cooperative or not |
+| Fig. 4 | All-to-all (exact) vs neighbours only and 1/d^1.5 contacts (simulation, 1000 copies) |
+| Fig. 5 | Switches per generation against F and t_gen, with DNA replication |
+| Fig. 6 | Effect of region size N and of the enzyme asymmetry β |
+
+The plots are already saved in the notebook, so it can be read on GitHub without running it.
+Figures 4 and 5 take a long time to recompute.
+
+**Cross-check.** `code/dodd_model.py` was written independently of the notebook. Both give the
+same numbers, for example a mean lifetime of 1.9×10⁵ (F = 2.5) and 1.75×10⁸ (F = 4), and
+G = 0.949 at F = 2.6.
 
 ## How to run
 
