@@ -145,3 +145,7 @@ outputs are saved in the notebook.
 - In the neighbour-only model, the two end nucleosomes recruit their only neighbour; the paper does
   not specify this.
 - The paper itself is not included; please use the DOI link above.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
