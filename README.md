@@ -10,6 +10,10 @@ Course: Physical Models of Living Systems, University of Padova (Physics of Data
 
 Part 3 asks how robust the memory is to **noise**, **DNA replication** and **short-range contacts**.
 
+![Summary: landscape vs N, and lifetime vs N for all-to-all and neighbours-only contacts](figures/summary.png)
+
+*Left: the hill between the silent and active states grows linearly with N. Right: with all-to-all contacts the lifetime grows exponentially with N; with neighbours only it stays almost flat, and a single border crosses the region in a time ∝ N².*
+
 ## The model in one paragraph
 
 A DNA region has N nucleosomes, each **M** (silent), **U** (unmodified) or **A** (active).
@@ -26,6 +30,7 @@ Time is measured in attempted conversions per nucleosome.
 | `code/dodd_model.py` | Exact Markov chain on the states (M, A): transition matrix, replication, stationary distribution, switching rate per generation, mean lifetime |
 | `code/run_all.py` | Reproduces every number on the slides (below) |
 | `code/neighbours_only.c` | Stochastic simulation where nucleosomes recruit only their two neighbours |
+| `code/make_figure.py` | Makes `figures/summary.png` |
 | `slides/` | Our Part 3 slides (PDF and PowerPoint) |
 
 ## How to run
